@@ -10,22 +10,23 @@ class AppStrings {
 
   static const String availableForWork = 'Available for work';
   static const String hiIm = "Hi, I'm";
-  static const String developerName = 'Krishna Gopal Sen';
-  static const String developerTitle = 'Sr. Mobile Application Developer';
+  static const String developerName = 'Vijay Parmar';
+  static const String developerTitle = 'Sr. QA Engineer | Agile Project Delivery Manager';
   static const String heroBio =
-      'Senior Flutter & Android Developer crafting scalable cross-platform mobile applications with modern architectures and real-time solutions.'
-      '\n9+ Years Experience\nFlutter | Kotlin | Android | Firebase | Clean Architecture';
+      'Result-oriented QA professional and Agile Project Delivery Manager with 5+ years of combined experience '
+      'leading end-to-end software delivery across web and mobile platforms.'
+      '\n5+ Years Experience\nManual Testing | API Testing | Agile/Scrum | JIRA | Azure DevOps';
 
   static const String hireMe = 'Hire Me';
   static const String downloadCV = 'Download CV';
   static const String contactMe = 'Contact Me';
 
-  static const String yearsExp = '9+';
+  static const String yearsExp = '5+';
   static const String yearsExpLabel = 'Years Exp.';
-  static const String appsBuilt = '40+';
-  static const String appsBuiltLabel = 'Apps Built';
-  static const String happyClients = '15+';
-  static const String happyClientsLabel = 'Happy Clients';
+  static const String appsBuilt = '15+';
+  static const String appsBuiltLabel = 'Projects';
+  static const String happyClients = '5+';
+  static const String happyClientsLabel = 'Domains';
   static const String chooseYourAvatar = 'Choose Your Avatar';
 
   // ─────────────────────────────────────────────
@@ -33,9 +34,9 @@ class AppStrings {
   // ─────────────────────────────────────────────
 
   static const String aboutTag = 'ABOUT ME';
-  static const String aboutTitle = 'Passionate Flutter & Android Developer';
+  static const String aboutTitle = 'Passionate QA Engineer & Agile Project Manager';
   static const String aboutSubtitle =
-      'Creating scalable and high-performance mobile applications for Android, iOS, and Web.';
+      'Delivering high-quality software on time, in-scope, and within budget across web and mobile platforms.';
 
   static const String labelName = 'Name';
   static const String labelLocation = 'Location';
@@ -43,40 +44,40 @@ class AppStrings {
   static const String labelPlatforms = 'Platforms';
   static const String labelLanguages = 'Languages';
 
-  static const String infoName = 'Mr. Krishna Gopal Sen';
+  static const String infoName = 'Mr. Vijay Parmar';
   static const String infoLocation = 'Indore (India)';
-  static const String infoExperience = '9+ Years';
-  static const String infoPlatforms = 'Android | iOS | Web';
-  static const String infoLanguages = 'Flutter | Dart | Kotlin | Java';
+  static const String infoExperience = '5+ Years';
+  static const String infoPlatforms = 'Web | Mobile (iOS & Android)';
+  static const String infoLanguages = 'Basic Java | Python (Learning) | SQL | REST APIs | JSON';
 
-  static const String miniStatApps = '40+';
-  static const String miniStatAppsLabel = 'Apps';
-  static const String miniStatClients = '15+';
-  static const String miniStatClientsLabel = 'Clients';
-  static const String miniStatRating = '4.5';
-  static const String miniStatRatingLabel = 'Rating';
+  static const String miniStatApps = '15+';
+  static const String miniStatAppsLabel = 'Projects';
+  static const String miniStatClients = '5+';
+  static const String miniStatClientsLabel = 'Domains';
+  static const String miniStatRating = '100%';
+  static const String miniStatRatingLabel = 'SLA';
 
-  static const String aboutHeading = 'Building Digital Experiences';
+  static const String aboutHeading = 'Delivering Quality Digital Experiences';
   static const String aboutPara1 =
-      'Senior Flutter & Android Developer with 9+ years of experience in building '
-      'scalable and high-performance mobile applications for Android and iOS platforms.'
-      'Skilled in Flutter, Kotlin, Java, Firebase, REST APIs, and real-time application development.';
+      'Agile Project Delivery Manager, Associate Project Manager, and Manual QA Lead with 5+ years of combined '
+      'experience, including 3 years in Manual QA Leadership and 2+ years in Agile Project Delivery and Project '
+      'Management, leading end-to-end software delivery across web and mobile platforms.';
   static const String aboutPara2 =
-      'I also have knowledge of backend technologies including Node.js,'
-      ' Express.js, and MongoDB for building scalable APIs and backend services. '
-      'Experienced in developing enterprise applications including airport transfer systems, '
-      'eCommerce platforms, POS solutions, and multi-vendor apps.';
+      'Strong expertise in Business Analysis, BRD/FRD documentation, requirement gathering, process mapping, '
+      'project coordination, manual testing, regression testing, defect management, UAT support, and API testing. '
+      'Certified Salesforce Associate with proven expertise in CRM-based application testing. '
+      'Successfully delivered 5+ applications across E-Commerce, CRM, Transportation, Education, and Event Management domains.';
   static const String aboutWhatIBring = 'What I bring to the table:';
 
   static const List<String> aboutBullets = [
-    '⚡ Scalable and high-performance mobile applications.',
-    '📱 Cross-platform Android & iOS development with Flutter.',
-    '🔥 Firebase integration (Auth, Firestore, Push Notifications).',
-    '🌐 REST API development with Node.js & Express.js.',
-    '🗄️ MongoDB database integration and backend handling.',
-    '🗺️ Google Maps & real-time tracking systems.',
-    '🏗️ Clean Architecture with GetX, Riverpod, Bloc & MVVM.',
-    '🚀 Play Store & App Store deployment experience.',
+    '⚡ End-to-end Agile project delivery with zero critical post-release defects.',
+    '📋 Sprint planning, backlog grooming, release management & retrospectives.',
+    '🔍 Manual, API, UI/UX, regression, integration & database testing.',
+    '🛠️ Proficient in JIRA, Azure DevOps, Postman, SQL, and BrowserStack.',
+    '📄 BRD/FRD documentation, user story authoring & acceptance criteria.',
+    '🤝 Stakeholder management, client communication & risk mitigation.',
+    '📊 Sprint dashboards, burn-down analysis & executive status reporting.',
+    '✅ 100% sprint commitment and client SLA adherence across multiple projects.',
   ];
 
   // ─────────────────────────────────────────────
@@ -86,46 +87,47 @@ class AppStrings {
   static const String skillsTag = 'MY SKILLS';
   static const String skillsTitle = 'Technical Expertise';
   static const String skillsSubtitle =
-      'Technologies I use to build modern mobile applications.';
+      'Tools and methodologies I use to ensure quality and deliver projects on time.';
 
   static const List<SkillItem> skills = [
-    // Mobile Development
-    SkillItem('Flutter', 0.95, '🐦'),
-    SkillItem('Dart', 0.93, '🎯'),
-    SkillItem('Kotlin', 0.82, '🟣'),
-    SkillItem('Java', 0.80, '☕'),
-    SkillItem('Android SDK', 0.90, '🤖'),
-    SkillItem('Jetpack Compose', 0.78, '🧩'),
+    // Testing Types
+    SkillItem('Manual Testing', 0.95, '🧪'),
+    SkillItem('API Testing', 0.90, '🔌'),
+    SkillItem('UI/UX Testing', 0.88, '🎨'),
+    SkillItem('Regression Testing', 0.92, '🔄'),
+    SkillItem('Functional Testing', 0.90, '⚙️'),
+    SkillItem('Integration Testing', 0.85, '🔗'),
+    SkillItem('Database Testing', 0.83, '🗄️'),
+    SkillItem('Performance Testing', 0.80, '📈'),
+    SkillItem('Mobile Testing', 0.88, '📱'),
+    SkillItem('Responsive Testing', 0.85, '💻'),
 
-    // Architecture & State Management
-    SkillItem('MVVM', 0.88, '🏗️'),
-    SkillItem('Clean Architecture', 0.86, '🛠️'),
-    SkillItem('GetX', 0.90, '⚡'),
-    SkillItem('Riverpod', 0.80, '🌊'),
-    SkillItem('Bloc / Cubit', 0.82, '🧱'),
-    SkillItem('Provider', 0.87, '📦'),
+    // Project Management & Agile
+    SkillItem('Agile / Scrum', 0.92, '🏃'),
+    SkillItem('Sprint Planning', 0.90, '📅'),
+    SkillItem('Release Management', 0.88, '🚀'),
+    SkillItem('Backlog Grooming', 0.87, '📋'),
+    SkillItem('Stakeholder Management', 0.85, '🤝'),
+    SkillItem('Risk Management', 0.83, '⚠️'),
+    SkillItem('BRD/FRD Documentation', 0.85, '📄'),
+    SkillItem('Kanban', 0.80, '📊'),
 
-    // Backend & Database
-    SkillItem('REST APIs', 0.85, '🌐'),
-    SkillItem('Firebase Auth', 0.88, '🔥'),
-    SkillItem('Firestore', 0.84, '📂'),
-    SkillItem('FCM', 0.83, '🔔'),
-    SkillItem('SQLite', 0.80, '🗄️'),
-    SkillItem('Hive', 0.78, '🍯'),
-    SkillItem('Node.js', 0.78, '🟢'),
-    SkillItem('MongoDB', 0.76, '🍃'),
-    SkillItem('Spring Boot', 0.72, '☕'),
+    // Tools
+    SkillItem('JIRA', 0.92, '🐞'),
+    SkillItem('Azure DevOps', 0.88, '☁️'),
+    SkillItem('Postman', 0.90, '📬'),
+    SkillItem('SQL', 0.83, '🗃️'),
+    SkillItem('BrowserStack', 0.80, '🌐'),
+    SkillItem('Trello', 0.85, '📌'),
+    SkillItem('Confluence', 0.80, '📝'),
+    SkillItem('Mantis / Bugzilla', 0.78, '🐛'),
+    SkillItem('JMeter', 0.75, '⚡'),
+    SkillItem('LambdaTest', 0.78, '🧬'),
 
-    // Tools & DevOps
-    SkillItem('Git & GitHub', 0.88, '🐙'),
-    SkillItem('Codemagic', 0.78, '🚀'),
-    SkillItem('CI/CD', 0.80, '🔄'),
-    SkillItem('Android Studio', 0.92, '🤖'),
-    SkillItem('VS Code', 0.90, '💻'),
-    SkillItem('Play Store Deployment', 0.85, '📱'),
-    SkillItem('App Store Deployment', 0.75, '🍎'),
-    SkillItem('TestFlight', 0.78, '✈️'),
-    SkillItem('Xcode', 0.75, '🛠️'),
+    // Languages / Frameworks
+    SkillItem('REST APIs / JSON', 0.85, '🌍'),
+    SkillItem('Basic Java', 0.72, '☕'),
+    SkillItem('Python (Learning)', 0.55, '🐍'),
   ];
 
   // ─────────────────────────────────────────────
@@ -135,92 +137,75 @@ class AppStrings {
   static const String servicesTag = 'SERVICES';
   static const String servicesTitle = 'What I Provide';
   static const String servicesSubtitle =
-      'End-to-end mobile development services tailored to your needs.';
+      'End-to-end QA and project management services tailored to your delivery needs.';
   static const String readMore = 'Read more';
   static const String close = 'Close';
 
   static const List<ServiceItem> services = [
     ServiceItem(
-      Icons.android,
-      'Android App Development',
-      'Build high-performance native Android applications using Flutter, Kotlin, and Java. '
-          'Experienced in enterprise-level apps including airport transfer, eCommerce, POS systems, '
-          'and multi-vendor platforms. Skilled in MVVM and Clean Architecture with state management '
-          'using Riverpod, Bloc, GetX, and Provider. Integrated Google Maps API, real-time tracking, '
-          'Firebase services, and payment gateways across 15+ production apps. Published and managed '
-          'release builds on Google Play Store with CI/CD using Codemagic.',
-    ),
-    ServiceItem(
-      Icons.apple,
-      'iOS App Development',
-      'Develop cross-platform iOS applications using Flutter with native-feel animations and smooth '
-          'interactions. Experienced in migrating native iOS features to Flutter achieving 95% feature '
-          'parity with 60% reduction in codebase size. Integrated Firebase Auth, Firestore, and FCM '
-          'push notifications supporting 10K+ monthly active users. Managed App Store submissions, '
-          'TestFlight beta distribution, and production release builds for multiple live iOS applications.',
+      Icons.bug_report_outlined,
+      'Manual & Functional Testing',
+      'Design and execute comprehensive test plans, test scenarios, and test cases for web and mobile applications. '
+          'Experienced in functional, regression, integration, UI/UX, and database testing across E-Commerce, CRM, '
+          'Transportation, Education, and Event Management domains. Delivered 15+ digital transformation projects '
+          'with zero critical post-release defects. Skilled in defect lifecycle management, triage, and resolution SLAs.',
     ),
     ServiceItem(
       Icons.api_outlined,
-      'API Integration',
-      'Integrate RESTful APIs with clean architecture and efficient data handling across Android and '
-          'iOS platforms. Experienced in connecting apps to Firebase, Retrofit, third-party SDKs, and '
-          'Socket.io for real-time communication. Worked with backend teams using Spring Boot to improve '
-          'API response time by 55%. Implemented secure authentication flows, OTP verification, and '
-          'seamless data sync between app and server.',
+      'API Testing & Validation',
+      'Perform thorough API testing using Postman and REST Assured for back-end validation. Experienced in validating '
+          'RESTful APIs, JSON payloads, authentication flows, subscription workflows, and payment gateway integrations '
+          'including Razorpay. Built reusable Postman and SQL validation suites adopted as project-wide templates, '
+          'significantly reducing test setup time on new engagements.',
     ),
     ServiceItem(
-      Icons.map_outlined,
-      'Real-Time Tracking',
-      'Implement live location tracking, Google Maps API integration, and real-time ride tracking '
-          'systems. Built complete driver and passenger tracking for airport transfer applications using '
-          'Socket.io and WebSocket. Developed route navigation, ride status updates, and location-based '
-          'features across 3+ production apps. Led Google Maps integration in a 6-member team increasing '
-          'user engagement by 65%.',
+      Icons.speed_outlined,
+      'Performance & Load Testing',
+      'Conduct performance and load testing using JMeter and BrowserStack to identify bottlenecks and ensure '
+          'application scalability. Experienced in cross-browser and responsive testing using LambdaTest and '
+          'BrowserStack. Validate application behaviour under varying load conditions and report performance metrics '
+          'to development teams for optimization.',
     ),
     ServiceItem(
-      Icons.cloud_outlined,
-      'Firebase & Backend Setup',
-      'Setup and manage Firebase Authentication, Cloud Firestore, and FCM push notifications for '
-          'scalable mobile backends. Supported 10K+ monthly active users with secure and reliable Firebase '
-          'infrastructure. Experienced in real-time chat implementation handling 15K+ monthly messages. '
-          'Configured CI/CD pipelines using Codemagic and GitHub Actions for automated builds and '
-          'deployments across Android and iOS platforms.',
+      Icons.rocket_launch_outlined,
+      'Agile Project Delivery',
+      'Own end-to-end Agile project delivery for concurrent web and mobile applications, managing scope, timelines, '
+          'and release milestones across multi-disciplinary teams. Facilitate all Scrum ceremonies — sprint planning, '
+          'daily stand-ups, sprint reviews, and retrospectives. Improved sprint velocity by 20%+ through restructured '
+          'Jira workflows and refined backlog grooming practices. Maintained 100% sprint commitment and client SLA '
+          'adherence across multiple simultaneous Agile projects.',
     ),
     ServiceItem(
-      Icons.payment,
-      'Payment Integration',
-      'Integrate secure payment gateways, OTP verification systems, and smooth in-app checkout '
-          'experiences. Implemented payment flows in eCommerce, multi-vendor, and airport transfer '
-          'applications. Experienced in building reward point tracking, SKU browsing, and monthly claims '
-          'systems for contractor apps with 2000+ active users. Ensured secure transaction handling with '
-          'proper error management and user feedback.',
+      Icons.assignment_outlined,
+      'Business Analysis & Documentation',
+      'Author comprehensive BRD and user story libraries that reduce requirement ambiguity and cut rework cycles '
+          'across development sprints. Experienced in requirement gathering, process mapping, Figma screen validation '
+          'against design specifications, and UAT support. Introduced standardized milestone dashboards and status '
+          'reporting templates adopted across all active projects, improving delivery visibility for senior management.',
     ),
     ServiceItem(
-      Icons.bug_report_outlined,
-      'Bug Fixing & Optimization',
-      'Diagnose and resolve complex bugs, improve app responsiveness, and optimize overall performance. '
-          'Conducted unit, widget, and integration testing using flutter_test and Mockito for reliable '
-          'bug-free releases. Achieved 80% reduction in real-time data update lag through optimized sync '
-          'logic. Proficient in performance profiling, memory management, and reducing app load times '
-          'across Android and iOS platforms.',
+      Icons.people_outline,
+      'Stakeholder & Client Management',
+      'Lead stakeholder communication across client, development, QA, and operations teams. Manage expectations '
+          'and negotiate scope changes under tight delivery timelines. Experienced in managing client communication '
+          'for U.S.-based and Indian clients across CRM, transportation, and event management domains. Drive '
+          'go/no-go decisions, deployment checklists, rollback planning, and post-release monitoring.',
     ),
     ServiceItem(
-      Icons.devices_outlined,
-      'Cross-Platform Development',
-      'Develop Android and iOS applications from a single Flutter and Dart codebase using MVVM and '
-          'Clean Architecture. Built 15+ cross-platform apps reducing delivery time by nearly one-third '
-          'compared to native development. Skilled in reusable UI components, scalable module design, and '
-          'state management with Riverpod, Bloc, Cubit, GetX, and Provider. Maintained consistent user '
-          'experience and performance across both platforms.',
+      Icons.phonelink_outlined,
+      'Mobile Application Testing',
+      'Test mobile applications (iOS & Android) for registration flows, booking lifecycles, role-based access control, '
+          'real-time tracking, payment integrations, and push notifications. Experienced with airport transfer apps, '
+          'social dining platforms, travel apps, and educational management systems. Validate group assignment logic, '
+          'subscription flows, and location-based features for production-ready mobile apps.',
     ),
     ServiceItem(
-      Icons.store_outlined,
-      'App Store Deployment',
-      'Handle end-to-end app publishing for Google Play Store and Apple App Store including release '
-          'build management, signing, and store listing setup. Experienced with TestFlight beta distribution '
-          'and production deployment for multiple live applications. Configured CI/CD pipelines using '
-          'Codemagic for automated builds and deployments. Managed Play Store developer account for '
-          'Granth Technosoft Pvt. Ltd. with multiple published apps.',
+      Icons.verified_outlined,
+      'CRM & Salesforce Testing',
+      'Certified Salesforce Associate with proven expertise in CRM-based application testing. Collaborate with '
+          'cross-functional teams to deliver high-quality CRM web solutions. Experienced in validating Salesforce '
+          'workflows, role-based access, data integrity, and integration points. Ensure CRM applications meet '
+          'business requirements through structured test execution and defect management.',
     ),
   ];
 
@@ -229,87 +214,119 @@ class AppStrings {
   // ─────────────────────────────────────────────
 
   static const String projectsTag = 'PORTFOLIO';
-  static const String projectsTitle = 'My Recent Applications';
+  static const String projectsTitle = 'My Recent Projects';
   static const String projectsSubtitle =
-      'A showcase of production-ready applications I have developed for Android and iOS platforms.';
+      'A showcase of projects I have successfully delivered as QA Lead and Agile Project Manager.';
   static const String playStore = 'Play Store';
   static const String appStore = 'App Store';
   static const String gitHub = 'GitHub';
 
   static final List<ProjectItem> projects = [
     ProjectItem(
-      name: 'Twelve Client Airport Transfer',
+      name: 'CTLF – Twelve Client App',
       desc:
-      'Airport taxi booking app for London & UK passengers with instant booking, live driver tracking, trip history, payment gateway integration, and real-time trip updates.',
-      tags: ['Flutter', 'Firebase', 'GetX', 'Google Maps'],
+      'Airport taxi booking app for London & UK passengers with instant booking, live driver tracking, '
+          'trip history, and payment gateway integration. Led end-to-end Agile delivery as Senior QA Analyst — '
+          'tested registration and booking lifecycle, validated role-based access for Admin and Client profiles, '
+          'performed API testing via Postman, and managed defects in JIRA.',
+      tags: ['Mobile App', 'Agile', 'Postman', 'JIRA', 'SQL'],
       color: const Color(0xFF4F46E5),
       icon: Icons.local_taxi,
       image: 'assets/images/ctlficon.png',
-      playStoreUrl:
-      'https://play.google.com/store/apps/details?id=com.ctlf.userapp',
-      appStoreUrl:
-      'https://apps.apple.com/us/app/twelve-client-airport-transfer/id1476364449',
+      playStoreUrl: '',
+      appStoreUrl: '',
     ),
     ProjectItem(
-      name: 'Twelve Driver Airport Transfer',
+      name: 'CTLF – Twelve Driver App',
       desc:
-      'Professional airport transfer driver app with live ride dispatch, navigation, earnings dashboard, and real-time notifications.',
-      tags: ['Flutter', 'Socket.io', 'Firebase', 'MVVM'],
+      'Professional airport transfer driver app with live ride dispatch, navigation, earnings dashboard, '
+          'and real-time notifications. Validated Driver user profile flows, trip status updates, and back-end '
+          'APIs via Postman. Coordinated Agile sprints, daily stand-ups, and defect tracking in JIRA for '
+          'a U.S.-based client.',
+      tags: ['Mobile App', 'Agile', 'Postman', 'JIRA', 'REST Assured'],
       color: const Color(0xFF059669),
       icon: Icons.drive_eta,
       image: 'assets/images/ctlficon.png',
-      playStoreUrl:
-      'https://play.google.com/store/apps/details?id=ctlf.mediafirst.ro',
-      appStoreUrl:
-      'https://apps.apple.com/us/app/twelve-driver-airport-transfer/id1339195128',
+      playStoreUrl: '',
+      appStoreUrl: '',
     ),
     ProjectItem(
-      name: 'AppVyapar Elite',
+      name: 'Visit Newport Beach – Group Sales',
       desc:
-      'GST billing, POS, ERP, inventory, invoicing, and business management application with real-time stock and cash tracking.',
-      tags: ['Flutter', 'REST API', 'GetX', 'Firebase'],
+      'iPad group sales application for Newport Beach tourism. Validated booking flows, group sales '
+          'lifecycle, and UI/UX across device sizes. Performed functional and regression testing, managed '
+          'defects, and supported App Store release verification.',
+      tags: ['iPad App', 'Travel', 'Group Sales', 'iOS'],
+      color: const Color(0xFF0EA5E9),
+      icon: Icons.beach_access,
+      image: '',
+      playStoreUrl: '',
+      appStoreUrl: 'https://apps.apple.com/us/app/visit-newport-beach-group-sale/id1300560138',
+    ),
+    ProjectItem(
+      name: 'Discover Denton – Group Sales',
+      desc:
+      'Group sales and tourism discovery app for Denton. Tested registration, group booking workflows, '
+          'and content management features. Conducted API validation via Postman and ensured UI consistency '
+          'across iOS devices ahead of App Store release.',
+      tags: ['iOS App', 'Tourism', 'Group Sales', 'Postman'],
+      color: const Color(0xFF8B5CF6),
+      icon: Icons.location_city,
+      image: '',
+      playStoreUrl: '',
+      appStoreUrl: 'https://apps.apple.com/us/app/discover-denton-group-sales/id6443730522',
+    ),
+    ProjectItem(
+      name: 'Visit Irving',
+      desc:
+      'Tourism and destination app for Irving, Texas. Validated event listings, itinerary features, '
+          'and location-based content. Performed functional, regression, and UI/UX testing across iOS '
+          'devices. Supported deployment verification and post-release monitoring.',
+      tags: ['iOS App', 'Tourism', 'Event Management', 'JIRA'],
       color: const Color(0xFFF59E0B),
-      icon: Icons.storefront,
-      image: 'assets/images/appvyparelite.png',
-      playStoreUrl:
-      'https://play.google.com/store/apps/details?id=com.yugtechno.appvyapar',
+      icon: Icons.map_outlined,
+      image: '',
+      playStoreUrl: '',
+      appStoreUrl: 'https://apps.apple.com/us/app/visit-irving/id1489692606',
     ),
     ProjectItem(
-      name: 'AppVyapar Business Admin',
+      name: 'GulfShores OrangeBeach App',
       desc:
-      'Business admin app for GST billing, order management, customer handling, offers, wallet management, and MIS reports.',
-      tags: ['Flutter', 'Provider', 'Firebase', 'POS'],
+      'Destination travel app for Gulf Shores and Orange Beach, Alabama. Tested attraction listings, '
+          'event management, and booking flows. Conducted regression and integration testing; validated '
+          'API responses and ensured consistent UI across iOS device sizes.',
+      tags: ['iOS App', 'Travel', 'Tourism', 'API Testing'],
+      color: const Color(0xFF10B981),
+      icon: Icons.waves,
+      image: '',
+      playStoreUrl: '',
+      appStoreUrl: 'https://apps.apple.com/us/app/gulfshores-orangebeach-app/id6444101358',
+    ),
+    ProjectItem(
+      name: 'California Sales (iPad App)',
+      desc:
+      'iPad sales application for California tourism and group sales management. Validated sales '
+          'workflows, group booking lifecycle, and data integrity via SQL back-end verification. '
+          'Performed UI/UX and responsive testing across iPad form factors and supported App Store release.',
+      tags: ['iPad App', 'Sales', 'Tourism', 'SQL', 'iOS'],
       color: const Color(0xFFDC2626),
-      icon: Icons.business_center,
-      image: 'assets/images/appvyaparadmin.png',
-      playStoreUrl:
-      'https://play.google.com/store/apps/details?id=com.yugtechno.appvyaparshop',
-      appStoreUrl:
-      'https://apps.apple.com/in/app/appvyapar-business-app/id1470244758',
+      icon: Icons.tablet_mac,
+      image: '',
+      playStoreUrl: '',
+      appStoreUrl: 'https://apps.apple.com/us/app/california-sales/id1662814435',
     ),
     ProjectItem(
-      name: 'AppVyapar Mini',
+      name: 'Visit Carlsbad',
       desc:
-      'Field staff and customer management app with attendance, visit check-in/check-out, task management, expenses, and live location tracking.',
-      tags: ['Flutter', 'Google Maps', 'GetX', 'SQLite'],
-      color: const Color(0xFF0891B2),
-      icon: Icons.people_alt,
-      image: 'assets/images/appvyaparmini.png',
-      playStoreUrl:
-      'https://play.google.com/store/apps/details?id=com.yugtechno.appvyaparmini',
-      appStoreUrl:
-      'https://apps.apple.com/in/app/appvyapar-mini/id6741160230',
-    ),
-    ProjectItem(
-      name: 'Anuraga Matrimony',
-      desc:
-      'Exclusive matrimony platform for Brahmin community with profile verification, matchmaking, daily matches, and payment integration.',
-      tags: ['Kotlin', 'Java', 'REST API', 'Payment Gateway'],
+      'Tourism destination app for Carlsbad, California. Tested content listings, event discovery, '
+          'and location-based features. Performed functional, regression, and UI/UX validation across '
+          'iOS devices. Coordinated defect management and supported App Store deployment verification.',
+      tags: ['iOS App', 'Tourism', 'Travel', 'JIRA'],
       color: const Color(0xFFBE9424),
-      icon: Icons.favorite,
-      image: 'assets/images/anurahmato.png',
-      playStoreUrl:
-      'https://play.google.com/store/apps/details?id=com.jashnasolutions.anuragamatrimony',
+      icon: Icons.sunny,
+      image: '',
+      playStoreUrl: '',
+      appStoreUrl: 'https://apps.apple.com/us/app/visit-carlsbad/id6447433163',
     ),
   ];
 
@@ -320,88 +337,74 @@ class AppStrings {
   static const String experienceTag = 'EXPERIENCE';
   static const String experienceTitle = 'My Work History';
   static const String experienceSubtitle =
-      '9+ years of building real products across mobile platforms.';
+      '5+ years delivering quality software and managing Agile projects across multiple domains.';
 
   static final List<ExperienceModel> experiences = [
     ExperienceModel(
-      company: 'Syscraft Information System Pvt. Ltd.',
-      role: 'Senior Flutter Developer',
-      duration: 'Dec 2025 – Present',
+      company: 'Syscraft Information Systems Pvt. Ltd.',
+      role: 'Sr. QA Engineer | Agile Project Delivery Manager | Associate Project Manager',
+      duration: 'Aug 2021 – Present',
       location: 'Indore',
       responsibilities: [
-        'Developing enterprise-level Flutter applications for Android and iOS platforms.',
-        'Working on airport transfer and real-time tracking apps (Twelve Client & Driver).',
-        'Implementing scalable MVVM architecture, REST API integration, and payment systems.',
-        'Collaborating with backend and QA teams for production deployment and app optimization.',
-        'Managing Play Store and App Store release builds for UK-based client Twelve Transfers.',
+        'Owned end-to-end Agile project delivery for 5+ concurrent web and mobile applications, managing scope, timelines, and release milestones.',
+        'Facilitated all Scrum ceremonies — sprint planning, daily stand-ups, sprint reviews, and retrospectives.',
+        'Drove release management including go/no-go decisions, deployment checklists, rollback planning, and post-release monitoring.',
+        'Maintained real-time sprint tracking in JIRA and Azure DevOps; delivered executive-level sprint burn-down analysis.',
+        'Led stakeholder communication across client, development, QA, and operations teams; negotiated scope changes under tight timelines.',
+        'Governed defect lifecycle management, triage processes, and resolution SLAs to safeguard sprint commitments.',
+        'Authored BRD and user story libraries that reduced requirement ambiguity and cut rework cycles.',
+        'Improved sprint velocity by 20%+ through restructured JIRA workflows and refined backlog grooming.',
       ],
-      icon: Icons.flight_takeoff,
+      icon: Icons.rocket_launch,
       accentColor: Color(0xFF6C63FF),
     ),
     ExperienceModel(
-      company: 'Granth Technosoft Pvt. Ltd.',
-      role: 'Senior Android / Flutter Developer',
-      duration: 'Apr 2024 – Oct 2025',
+      company: 'MTL Pipes (I) Pvt. Ltd.',
+      role: 'Maintenance Engineer',
+      duration: 'Jan 2020 – Jan 2021',
       location: 'Indore',
       responsibilities: [
-        'Collaborated with 8+ developers to build 15+ cross-platform apps using Flutter & MVVM, reducing delivery time by ~33%.',
-        'Engineered RESTful APIs with Spring Boot, improving response time by 55%.',
-        'Integrated Firebase services (Auth, Firestore, FCM) to support 10K+ MAUs.',
-        'Migrated 5 native iOS/Android apps to Flutter — 95% feature parity, 60% smaller codebase.',
-        'Boosted client satisfaction and repeat business by 60% through proactive requirement gathering.',
+        'Technical troubleshooting, product validation, and process quality management.',
+        'Assisted development teams in product testing, requirement analysis, and client coordination.',
       ],
-      icon: Icons.rocket_launch,
+      icon: Icons.settings,
       accentColor: Color(0xFF00BFA6),
     ),
     ExperienceModel(
-      company: 'Yug Technosoft',
-      role: 'Android / Flutter Developer',
-      duration: 'Jan 2021 – Mar 2024',
+      company: 'Porwal Auto Components Ltd.',
+      role: 'Maintenance Engineer',
+      duration: 'Jan 2018 – Jan 2020',
       location: 'Indore',
       responsibilities: [
-        'Mentored 4 junior developers via bi-weekly sessions, increasing feature delivery accuracy by 55%.',
-        'Led Google Maps API integration in 3 location-based apps, increasing user engagement by 65%.',
-        'Implemented real-time chat via Firebase handling 15K+ monthly messages.',
-        'Delivered 5+ eCommerce and grocery app builds, improving user retention by 60%.',
+        'Process validation, quality coordination, and technical issue resolution.',
+        'Conducted gorilla testing and monkey testing for product quality assurance.',
       ],
-      icon: Icons.map_outlined,
+      icon: Icons.build,
       accentColor: Color(0xFFFF6B6B),
     ),
     ExperienceModel(
-      company: 'SKB Infocom Pvt. Ltd.',
-      role: 'Android Developer',
-      duration: 'Dec 2019 – Jan 2021',
+      company: 'Kehems Engineering Pvt. Ltd.',
+      role: 'PLC Programmer & Test Engineer',
+      duration: 'Jan 2015 – Jan 2017',
       location: 'Indore',
       responsibilities: [
-        'Developed Android applications for business and enterprise domains.',
-        'Worked on POS (Clover/PAX device) app — migrated to Kotlin, implemented SQLite + MVVM.',
-        'Added inventory, order and billing features to the POS system.',
+        'PLC programming, technical validation, and client coordination.',
+        'Conducted alpha and beta testing for engineering products and systems.',
       ],
-      icon: Icons.point_of_sale,
+      icon: Icons.memory,
       accentColor: Color(0xFFF59E0B),
     ),
     ExperienceModel(
-      company: 'Bit-7 Informatics',
-      role: 'Jr. Android Developer',
-      duration: 'Oct 2017 – Dec 2019',
-      location: 'Bhopal',
+      company: 'Scientech Technologies Pvt. Ltd.',
+      role: 'R&D Engineer / Technical Support Executive',
+      duration: 'Jan 2009 – Jan 2015',
+      location: 'Indore',
       responsibilities: [
-        'Developed Android applications with focus on UI/UX and API integration.',
+        'Provided technical support and troubleshooting for electronic test and measurement instruments.',
+        'Conducted product testing, technical issue analysis, and coordination with engineering teams.',
       ],
-      icon: Icons.phone_android,
+      icon: Icons.science,
       accentColor: Color(0xFF3B82F6),
-    ),
-    ExperienceModel(
-      company: 'App Legend Pvt. Ltd.',
-      role: 'Android Developer',
-      duration: 'Apr 2016 – Oct 2017',
-      location: 'Bhopal',
-      responsibilities: [
-        'Started career building Android applications.',
-        'Developed core skills in Java, XML, and Android SDK.',
-      ],
-      icon: Icons.code,
-      accentColor: Color(0xFF10B981),
     ),
   ];
 
@@ -421,8 +424,8 @@ class AppStrings {
   static const String emailHint = 'contact@gmail.com';
   static const String contactNumber = 'Contact Number';
   static const String contactNumberHint = '+91 9876543210';
-  static const String email = 'krishnagopalsen22@gmail.com';
-  static const String phone = '+91 87704 00610';
+  static const String email = 'paramvijay240@gmail.com';
+  static const String phone = '+91 99936 66438';
   static const String location = 'Indore, India';
   static const String subject = 'Subject';
   static const String subjectHint = 'Project Inquiry';
@@ -440,29 +443,14 @@ class AppStrings {
 
   static const List<SocialLink> socialLinks = [
     SocialLink(
-      'GitHub',
-      FontAwesomeIcons.github,
-      'https://github.com/KrishnaGopalSen',
-    ),
-    SocialLink(
       'LinkedIn',
       FontAwesomeIcons.linkedinIn,
-      'https://www.linkedin.com/in/krishna-gopal-8b85338b/',
-    ),
-    SocialLink(
-      'Twitter',
-      FontAwesomeIcons.xTwitter,
-      'https://x.com/krishna28051986',
-    ),
-    SocialLink(
-      'Instagram',
-      FontAwesomeIcons.instagram,
-      'https://www.instagram.com/krishngopal28?igsh=dmE4YjE5bmZhMHN5',
+      'https://www.linkedin.com/in/vijay-parmar',
     ),
     SocialLink(
       'WhatsApp',
       FontAwesomeIcons.whatsapp,
-      'https://wa.me/918770400610',
+      'https://wa.me/919993666438',
     ),
   ];
 
@@ -484,26 +472,23 @@ class AppStrings {
     ),
   ];
 
+  // ─────────────────────────────────────────────
+  // FOOTER SECTION
+  // ─────────────────────────────────────────────
 
-// ─────────────────────────────────────────────
-// FOOTER SECTION
-// ─────────────────────────────────────────────
-
-
-  static const String footerName        = 'Krishna Gopal Sen';
-  static const String footerInitials    = 'KG';
-  static const String footerTagline     = 'Flutter & Mobile App Developer crafting\nbold, performant cross-platform experiences.';
-  static const String footerAvailable   = 'Available for freelance';
+  static const String footerName        = 'Vijay Parmar';
+  static const String footerInitials    = 'VP';
+  static const String footerTagline     = 'Sr. QA Engineer & Agile Project Delivery Manager\ndelivering quality software on time, every time.';
+  static const String footerAvailable   = 'Available for opportunities';
   static const String footerNavTitle    = 'Navigation';
   static const String footerServTitle   = 'Services';
   static const String footerStayUpdated = 'Stay Updated';
   static const String footerStayDesc    = 'Get notified about new projects\nand articles.';
 
   static const String footerSubscribed  = "You're subscribed!";
-  static const String footerCopyright   = 'Krishna Gopal. All rights reserved.';
+  static const String footerCopyright   = 'Vijay Parmar. All rights reserved.';
   static const String footerMadeWith    = 'Made with ';
   static const String footerUsingFlutter = ' using Flutter';
-
 
   static const List<FooterLink> navLinks = [
     FooterLink('Home'),
@@ -515,25 +500,23 @@ class AppStrings {
   ];
 
   static const List<FooterLink> serviceLinks = [
-    FooterLink('Flutter Apps'),
-    FooterLink('UI/UX Design'),
-    FooterLink('API Integration'),
-    FooterLink('Consulting'),
-   FooterLink('Code Review'),
+    FooterLink('Manual Testing'),
+    FooterLink('API Testing'),
+    FooterLink('Agile Delivery'),
+    FooterLink('Business Analysis'),
+    FooterLink('QA Consulting'),
   ];
 
   static const List<SocialItem> socialItems = [
-    SocialItem( 'GitHub',
-      FontAwesomeIcons.github,
-      'https://github.com/KrishnaGopalSen',),
-    SocialItem( 'LinkedIn',
+    SocialItem(
+      'LinkedIn',
       FontAwesomeIcons.linkedinIn,
-      'https://www.linkedin.com/in/krishna-gopal-8b85338b/',),
-    SocialItem( 'Twitter',
-      FontAwesomeIcons.xTwitter,
-      'https://x.com/krishna28051986',),
-    SocialItem(  'WhatsApp',
+      'https://www.linkedin.com/in/vijay-parmar',
+    ),
+    SocialItem(
+      'WhatsApp',
       FontAwesomeIcons.whatsapp,
-      'https://wa.me/918770400610',),
+      'https://wa.me/919993666438',
+    ),
   ];
 }

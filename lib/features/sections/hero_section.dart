@@ -92,7 +92,7 @@ class _HeroSectionState extends State<HeroSection>
                   child: SlideTransition(
                     position: _slideAnim,
                     child: isMob
-                        ? _buildMobile(context)
+                        ? _buildDesktop(context)
                         : _buildDesktop(context),
                   ),
                 ),
