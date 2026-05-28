@@ -3,6 +3,7 @@ import 'package:google_fonts/google_fonts.dart';
 
 import '../../themes/app_theme.dart';
 import '../responsive/responsive.dart';
+import '../string/appstring.dart';
 
 class NavBar extends StatefulWidget {
   const NavBar({
@@ -80,7 +81,7 @@ class _NavBarState extends State<NavBar> {
                           ).createShader(b);
                         },
                         child: Text(
-                          'KG',
+                          'VJ',
                           style: GoogleFonts.poppins(
                             fontSize: 26,
                             fontWeight: FontWeight.w800,
@@ -90,7 +91,7 @@ class _NavBarState extends State<NavBar> {
                       ),
                       const SizedBox(width: 8),
                       Text(
-                        'Krishna Gopal Sen',
+                        AppStrings.developerName,
                         style: GoogleFonts.poppins(
                           fontSize: 14,
                           fontWeight: FontWeight.w600,

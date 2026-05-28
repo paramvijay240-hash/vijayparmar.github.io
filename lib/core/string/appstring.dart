@@ -48,7 +48,7 @@ class AppStrings {
   static const String infoLocation = 'Indore (India)';
   static const String infoExperience = '5+ Years';
   static const String infoPlatforms = 'Web | Mobile (iOS & Android)';
-  static const String infoLanguages = 'Basic Java | Python (Learning) | SQL | REST APIs | JSON';
+  static const String infoLanguages = 'Basic Java | Python (Learning)\n| SQL | REST APIs | JSON';
 
   static const String miniStatApps = '15+';
   static const String miniStatAppsLabel = 'Projects';
@@ -220,6 +220,7 @@ class AppStrings {
   static const String playStore = 'Play Store';
   static const String appStore = 'App Store';
   static const String gitHub = 'GitHub';
+  static const String webLink = 'Website';
 
   static final List<ProjectItem> projects = [
     ProjectItem(
@@ -233,8 +234,10 @@ class AppStrings {
       color: const Color(0xFF4F46E5),
       icon: Icons.local_taxi,
       image: 'assets/images/ctlficon.png',
-      playStoreUrl: '',
-      appStoreUrl: '',
+      playStoreUrl:
+      'https://play.google.com/store/apps/details?id=com.ctlf.userapp',
+      appStoreUrl:
+      'https://apps.apple.com/us/app/twelve-client-airport-transfer/id1476364449',
     ),
     ProjectItem(
       name: 'CTLF – Twelve Driver App',
@@ -247,86 +250,66 @@ class AppStrings {
       color: const Color(0xFF059669),
       icon: Icons.drive_eta,
       image: 'assets/images/ctlficon.png',
-      playStoreUrl: '',
-      appStoreUrl: '',
+      playStoreUrl:
+      'https://play.google.com/store/apps/details?id=ctlf.mediafirst.ro',
+      appStoreUrl:
+      'https://apps.apple.com/us/app/twelve-driver-airport-transfer/id1339195128',
     ),
     ProjectItem(
-      name: 'Visit Newport Beach – Group Sales',
+      name: 'Lotus Electronics – Web & App',
       desc:
-      'iPad group sales application for Newport Beach tourism. Validated booking flows, group sales '
-          'lifecycle, and UI/UX across device sizes. Performed functional and regression testing, managed '
-          'defects, and supported App Store release verification.',
-      tags: ['iPad App', 'Travel', 'Group Sales', 'iOS'],
-      color: const Color(0xFF0EA5E9),
-      icon: Icons.beach_access,
-      image: '',
-      playStoreUrl: '',
-      appStoreUrl: 'https://apps.apple.com/us/app/visit-newport-beach-group-sale/id1300560138',
+      'E-Commerce platform for one of India\'s leading consumer electronics retail chains. Performed '
+          'end-to-end functional, regression, and UI/UX testing for both the web portal and mobile app. '
+          'Validated product listing, cart, checkout, payment gateway integration, and order management '
+          'workflows. Conducted API testing via Postman and managed defects in JIRA.',
+      tags: ['Web', 'Mobile App', 'E-Commerce', 'Postman', 'JIRA'],
+      color: const Color(0xFFEA580C),
+      icon: Icons.devices,
+      image: 'assets/vij/lotus_logo.png',
+      playStoreUrl: 'https://play.google.com/store/apps/details?id=com.lotusapp&hl=en_IN',
+      appStoreUrl: 'https://apps.apple.com/us/app/lotus-electronics-shopping-app/id1483217417',
+      webUrl: 'https://www.lotuselectronics.com/',
     ),
     ProjectItem(
-      name: 'Discover Denton – Group Sales',
+      name: 'IPSA – Web',
       desc:
-      'Group sales and tourism discovery app for Denton. Tested registration, group booking workflows, '
-          'and content management features. Conducted API validation via Postman and ensured UI consistency '
-          'across iOS devices ahead of App Store release.',
-      tags: ['iOS App', 'Tourism', 'Group Sales', 'Postman'],
-      color: const Color(0xFF8B5CF6),
-      icon: Icons.location_city,
-      image: '',
-      playStoreUrl: '',
-      appStoreUrl: 'https://apps.apple.com/us/app/discover-denton-group-sales/id6443730522',
+      'Web platform for IPSA. Performed comprehensive functional, regression, and integration testing '
+          'across all modules. Validated user authentication, role-based access control, data workflows, '
+          'and UI/UX consistency across browsers. Managed test cases and defect lifecycle in JIRA and '
+          'supported UAT and deployment verification.',
+      tags: ['Web', 'Functional Testing', 'Regression', 'JIRA', 'UAT'],
+      color: const Color(0xFF7C3AED),
+      icon: Icons.language,
+      image: 'assets/vij/ipsa_logo.png',
+      webUrl: 'https://ipsacademyindore.edu.in/ipsa/home',
     ),
     ProjectItem(
-      name: 'Visit Irving',
+      name: 'CureOnMedical Tourism – Web',
       desc:
-      'Tourism and destination app for Irving, Texas. Validated event listings, itinerary features, '
-          'and location-based content. Performed functional, regression, and UI/UX testing across iOS '
-          'devices. Supported deployment verification and post-release monitoring.',
-      tags: ['iOS App', 'Tourism', 'Event Management', 'JIRA'],
-      color: const Color(0xFFF59E0B),
-      icon: Icons.map_outlined,
-      image: '',
-      playStoreUrl: '',
-      appStoreUrl: 'https://apps.apple.com/us/app/visit-irving/id1489692606',
+      'Medical tourism web platform connecting patients with healthcare providers globally. Validated '
+          'doctor listing, appointment booking, inquiry workflows, and content management features. '
+          'Performed functional, regression, and cross-browser testing. Conducted API validation via '
+          'Postman and ensured HIPAA-aligned data handling across patient-facing modules.',
+      tags: ['Web', 'Healthcare', 'API Testing', 'Postman', 'Cross-Browser'],
+      color: const Color(0xFF0891B2),
+      icon: Icons.local_hospital_outlined,
+      image: 'assets/vij/cureon_logo.png',
+      webUrl: 'https://cureonmedicaltourism.com/',
     ),
     ProjectItem(
-      name: 'GulfShores OrangeBeach App',
+      name: 'Anand Jewels – App',
       desc:
-      'Destination travel app for Gulf Shores and Orange Beach, Alabama. Tested attraction listings, '
-          'event management, and booking flows. Conducted regression and integration testing; validated '
-          'API responses and ensured consistent UI across iOS device sizes.',
-      tags: ['iOS App', 'Travel', 'Tourism', 'API Testing'],
-      color: const Color(0xFF10B981),
-      icon: Icons.waves,
-      image: '',
-      playStoreUrl: '',
-      appStoreUrl: 'https://apps.apple.com/us/app/gulfshores-orangebeach-app/id6444101358',
-    ),
-    ProjectItem(
-      name: 'California Sales (iPad App)',
-      desc:
-      'iPad sales application for California tourism and group sales management. Validated sales '
-          'workflows, group booking lifecycle, and data integrity via SQL back-end verification. '
-          'Performed UI/UX and responsive testing across iPad form factors and supported App Store release.',
-      tags: ['iPad App', 'Sales', 'Tourism', 'SQL', 'iOS'],
-      color: const Color(0xFFDC2626),
-      icon: Icons.tablet_mac,
-      image: '',
-      playStoreUrl: '',
-      appStoreUrl: 'https://apps.apple.com/us/app/california-sales/id1662814435',
-    ),
-    ProjectItem(
-      name: 'Visit Carlsbad',
-      desc:
-      'Tourism destination app for Carlsbad, California. Tested content listings, event discovery, '
-          'and location-based features. Performed functional, regression, and UI/UX validation across '
-          'iOS devices. Coordinated defect management and supported App Store deployment verification.',
-      tags: ['iOS App', 'Tourism', 'Travel', 'JIRA'],
-      color: const Color(0xFFBE9424),
-      icon: Icons.sunny,
-      image: '',
-      playStoreUrl: '',
-      appStoreUrl: 'https://apps.apple.com/us/app/visit-carlsbad/id6447433163',
+      'Mobile application for a premium jewellery brand. Tested product catalogue, jewellery '
+          'customisation flows, wishlist, and secure checkout with payment gateway integration. '
+          'Performed functional, UI/UX, and regression testing across iOS and Android devices. '
+          'Validated push notifications and order tracking features; managed defects in JIRA.',
+      tags: ['Mobile App', 'iOS', 'Android', 'E-Commerce', 'JIRA'],
+      color: const Color(0xFFB45309),
+      icon: Icons.diamond_outlined,
+      image: 'assets/vij/anand_logo.png',
+      playStoreUrl: 'https://play.google.com/store/apps/details?id=com.syscraft.anandjewels&hl=en_IN',
+      appStoreUrl: 'https://apps.apple.com/us/app/anand-jewels/id6753678535',
+      webUrl: 'https://www.anandjewels.com/',
     ),
   ];
 

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:krishnaGopal/controller/theme_controller.dart';
-import 'package:krishnaGopal/core/responsive/responsive.dart';
-import 'package:krishnaGopal/core/widget/section_title.dart';
-import 'package:krishnaGopal/themes/app_theme.dart';
+import 'package:VijayParmar/controller/theme_controller.dart';
+import 'package:VijayParmar/core/responsive/responsive.dart';
+import 'package:VijayParmar/core/widget/section_title.dart';
+import 'package:VijayParmar/themes/app_theme.dart';
 import 'package:get/get.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -49,7 +49,7 @@ class ProjectsSection extends StatelessWidget {
                     isMob ? 1 : (R.isTablet(context) ? 2 : 3),
                     crossAxisSpacing: 20,
                     mainAxisSpacing: 20,
-                    childAspectRatio: isMob ? 1.10 : 1.08,
+                    childAspectRatio: isMob ? 1.01 : 1.01,
                   ),
                   itemCount: AppStrings.projects.length,
                   itemBuilder: (ctx, i) {
@@ -112,7 +112,7 @@ class _ProjectCardState extends State<_ProjectCard> {
         child: Column(
           children: [
             // ── Image / Icon header ──
-            p.image != null
+            p.image != ''
                 ? Container(
               height: 95,
               decoration: BoxDecoration(
@@ -263,6 +263,13 @@ class _ProjectCardState extends State<_ProjectCard> {
                             label: AppStrings.gitHub,
                             color: p.color,
                             url: p.githubUrl!,
+                          ),
+                        if (p.webUrl != null)
+                          _LinkBtn(
+                            icon: Icons.language,
+                            label: AppStrings.webLink,
+                            color: p.color,
+                            url: p.webUrl!,
                           ),
                       ],
                     ),

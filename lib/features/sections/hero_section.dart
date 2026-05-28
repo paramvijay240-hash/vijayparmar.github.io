@@ -4,7 +4,13 @@ import 'package:get/get.dart';
 import '../../controller/theme_controller.dart';
 import '../../core/responsive/responsive.dart';
 import '../../core/string/appstring.dart';
+import '../../core/widget/download_helper_stub.dart'
+if (dart.library.html) '../../core/widget/download_helper_web.dart';
 import '../../themes/app_theme.dart';
+
+import 'dart:typed_data';
+import 'package:flutter/foundation.dart' show kIsWeb;
+import 'package:flutter/services.dart' show rootBundle;
 
 // ============================
 // HERO SECTION
@@ -92,7 +98,7 @@ class _HeroSectionState extends State<HeroSection>
                   child: SlideTransition(
                     position: _slideAnim,
                     child: isMob
-                        ? _buildDesktop(context)
+                        ? _buildMobile(context)
                         : _buildDesktop(context),
                   ),
                 ),
@@ -102,6 +108,34 @@ class _HeroSectionState extends State<HeroSection>
         ),
       );
     });
+  }
+
+  Future<void> _downloadCV(BuildContext context) async {
+    try {
+      // Assets se bytes load karo
+      final ByteData data = await rootBundle.load('assets/files/vijayParmarCV.docx');
+      final Uint8List bytes = data.buffer.asUint8List();
+
+      if (kIsWeb) {
+        // Web ke liye
+        downloadFileWeb(bytes, 'vijayParmarCV.docx');
+      } else {
+        // Mobile/Desktop ke liye
+        await downloadFileMobile(bytes, 'vijayParmarCV.docx');
+      }
+
+      if (context.mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text('CV downloaded successfully!')),
+        );
+      }
+    } catch (e) {
+      if (context.mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text('Download failed: $e')),
+        );
+      }
+    }
   }
 
   Widget _buildDesktop(BuildContext context) {
@@ -277,7 +311,7 @@ class _HeroSectionState extends State<HeroSection>
             _OutlineButton(
               label: AppStrings.downloadCV,
               icon: Icons.download_outlined,
-              onTap: () {},
+              onTap: () => _downloadCV(context),
             ),
 
             _OutlineButton(

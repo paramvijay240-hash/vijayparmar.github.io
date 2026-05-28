@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:krishnaGopal/controller/theme_controller.dart';
-import 'package:krishnaGopal/core/responsive/responsive.dart';
-import 'package:krishnaGopal/themes/app_theme.dart';
+import 'package:VijayParmar/controller/theme_controller.dart';
+import 'package:VijayParmar/core/responsive/responsive.dart';
+import 'package:VijayParmar/themes/app_theme.dart';
 
 import '../../core/model/all_model.dart';
 import '../../core/string/appstring.dart';

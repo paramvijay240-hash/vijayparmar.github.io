@@ -1,5 +1,5 @@
-name: krishnaGopal
-description: "Krishna Gopal Sen - Sr. Mobile Application Developer"
+name: VijayParmar
+description: "Sr. QA Engineer | Agile Project Delivery Manager"
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -42,6 +42,8 @@ dependencies:
   font_awesome_flutter: ^11.0.0
   flutter_native_splash: ^2.4.7
   flutter_launcher_icons: ^0.14.4
+  path_provider: ^2.1.5
+  open_file: ^3.5.11
 
 dev_dependencies:
   flutter_test:
@@ -97,6 +99,11 @@ flutter:
     - assets/images/appvyaparmini.png
     - assets/images/anurahmato.png
     - assets/images/spicon.png
+    - assets/vij/lotus_logo.png
+    - assets/vij/ipsa_logo.png
+    - assets/vij/cureon_logo.png
+    - assets/vij/anand_logo.png
+    - assets/files/vijayParmarCV.docx
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

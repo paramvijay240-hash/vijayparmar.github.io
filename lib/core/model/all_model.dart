@@ -51,6 +51,7 @@ class ProjectItem {
     this.playStoreUrl,
     this.appStoreUrl,
     this.githubUrl,
+    this.webUrl,
   });
 
   final String name;
@@ -62,6 +63,7 @@ class ProjectItem {
   final String? playStoreUrl;
   final String? appStoreUrl;
   final String? githubUrl;
+  final String? webUrl;
 }
 
 class ExperienceModel {
